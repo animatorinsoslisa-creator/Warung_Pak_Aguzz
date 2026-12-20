@@ -1,8 +1,3 @@
-/* =========================================================
-   Nasi Goreng Pak Aguzz — Style Utama (Desktop First)
-   Palet: Coklat Tua, Sawo Matang, Emas Hangat, Krem Bersih
-   ========================================================= */
-
 :root {
   --coklat-tua: #3B2314;       /* Header, Footer, Hero & Judul Utama */
   --coklat-gelap: #26150B;     /* Gradasi & hover gelap */
@@ -394,28 +389,4 @@ main {
   font-size: 14px;
   border-top: 3px solid var(--emas);
   margin-top: auto;
-}
-
-/* Custom cursor foto bulat */
-.cursor-foto {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  object-fit: cover;
-  pointer-events: none;
-  z-index: 9999;
-  border: 2px solid #D4AF37;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
-  transform: translate(-50%, -50%);
-  transition: transform 0.08s ease-out;
-}
-
-/* Sembunyikan di layar sentuh / HP biar tidak mengganggu */
-@media (hover: none) and (pointer: coarse) {
-  .cursor-foto {
-    display: none;
-  }
 }
