@@ -134,5 +134,16 @@
     </div>
   </footer>
 
+<img src="cursor-foto.png" alt="" class="cursor-foto" id="cursorFoto" aria-hidden="true">
+  <script>
+    const cursorFoto = document.getElementById("cursorFoto");
+    if (cursorFoto && window.matchMedia("(hover: hover)").matches) {
+      window.addEventListener("mousemove", (e) => {
+        cursorFoto.style.left = `${e.clientX}px`;
+        cursorFoto.style.top = `${e.clientY}px`;
+      });
+    }
+  </script>
+  
 </body>
 </html>
