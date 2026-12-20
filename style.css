@@ -395,24 +395,22 @@ main {
   position: fixed;
   top: 0;
   left: 0;
-  width: 44px;
-  height: 44px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   object-fit: cover;
   pointer-events: none;
   user-select: none;
-  -webkit-user-select: none;
   z-index: 99999;
   border: 2px solid #D4AF37;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
   opacity: 0;
-  transform: translate3d(-9999px, -9999px, 0) translate(-50%, -50%);
-  transition: width 0.14s ease-out, height 0.14s ease-out, opacity 0.14s ease-out, border-color 0.14s ease-out, box-shadow 0.14s ease-out;
+  transform: translate3d(-9999px, -9999px, 0);
+  transition: width 0.12s ease, height 0.12s ease, opacity 0.12s ease, border-color 0.12s ease;
 }
 
 .cursor-foto--hover {
-  width: 58px;
-  height: 58px;
+  width: 48px;
+  height: 48px;
   border-color: #F3D97E;
-  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.55);
 }
