@@ -453,10 +453,3 @@ main {
   height: 58px;
   border-color: #F3D97E;
 }
-
-.cursor-foto--hover {
-  width: 58px;
-  height: 58px;
-  border-color: #F3D97E;
-  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.55);
-}
