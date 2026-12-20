@@ -440,12 +440,18 @@ main {
   border-radius: 50%;
   object-fit: cover;
   pointer-events: none;
-  z-index: 9999;
+  z-index: 99999;
   border: 2px solid #D4AF37;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
   opacity: 0;
-  transform: translate(-50%, -50%);
-  transition: width 0.14s ease-out, height 0.14s ease-out, opacity 0.14s ease-out, border-color 0.14s ease-out, box-shadow 0.14s ease-out;
+  transform: translate3d(-9999px, -9999px, 0) translate(-50%, -50%);
+  transition: width 0.14s ease-out, height 0.14s ease-out, opacity 0.14s ease-out, border-color 0.14s ease-out;
+}
+
+.cursor-foto--hover {
+  width: 58px;
+  height: 58px;
+  border-color: #F3D97E;
 }
 
 .cursor-foto--hover {
