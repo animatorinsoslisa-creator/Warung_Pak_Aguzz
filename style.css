@@ -428,7 +428,6 @@ main {
   a,
   button,
   [role="button"] {
-    cursor: none;
   }
 }
 
