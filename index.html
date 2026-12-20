@@ -162,31 +162,34 @@
     }
   </script>
 
-<img src="cursor-foto.png" alt="" class="cursor-foto" id="cursorFoto" aria-hidden="true">
+<img src="Foto Bulat Wajahku.png.png" alt="" class="cursor-foto" id="cursorFoto" aria-hidden="true">
   <script>
-    const cursorFoto = document.getElementById("cursorFoto");
-    if (cursorFoto && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-      window.addEventListener("mousemove", (e) => {
-        cursorFoto.style.opacity = "1";
-        cursorFoto.style.left = `${e.clientX}px`;
-        cursorFoto.style.top = `${e.clientY}px`;
+    (() => {
+      const el = document.getElementById("cursorFoto");
+      if (!el || !window.matchMedia("(hover: hover)").matches) return;
+
+      el.addEventListener("error", () => {
+        el.style.display = "none";
       });
 
-      document.addEventListener("mouseleave", () => {
-        cursorFoto.style.opacity = "0";
-      });
+      const move = (e) => {
+        if (el.style.display === "none") return;
+        el.style.opacity = "1";
+        el.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0) translate(-50%, -50%)`;
+      };
 
+      window.addEventListener("pointermove", move, { passive: true });
+      document.addEventListener("pointerleave", () => { el.style.opacity = "0"; });
       window.addEventListener("blur", () => {
-        cursorFoto.classList.remove("cursor-foto--hover");
-        cursorFoto.style.opacity = "0";
+        el.classList.remove("cursor-foto--hover");
+        el.style.opacity = "0";
       });
 
-      const targetInteraktif = document.querySelectorAll("a, button, [role='button']");
-      targetInteraktif.forEach((el) => {
-        el.addEventListener("mouseenter", () => cursorFoto.classList.add("cursor-foto--hover"));
-        el.addEventListener("mouseleave", () => cursorFoto.classList.remove("cursor-foto--hover"));
+      document.querySelectorAll("a, button, [role='button']").forEach((item) => {
+        item.addEventListener("pointerenter", () => el.classList.add("cursor-foto--hover"));
+        item.addEventListener("pointerleave", () => el.classList.remove("cursor-foto--hover"));
       });
-    }
+    })();
   </script>
   
 </body>
