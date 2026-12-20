@@ -102,6 +102,33 @@
       });
     }
   </script>
+
+<img src="cursor-foto.png" alt="" class="cursor-foto" id="cursorFoto" aria-hidden="true">
+  <script>
+    const cursorFoto = document.getElementById("cursorFoto");
+    if (cursorFoto && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      window.addEventListener("mousemove", (e) => {
+        cursorFoto.style.opacity = "1";
+        cursorFoto.style.left = `${e.clientX}px`;
+        cursorFoto.style.top = `${e.clientY}px`;
+      });
+
+      document.addEventListener("mouseleave", () => {
+        cursorFoto.style.opacity = "0";
+      });
+
+      window.addEventListener("blur", () => {
+        cursorFoto.classList.remove("cursor-foto--hover");
+        cursorFoto.style.opacity = "0";
+      });
+
+      const targetInteraktif = document.querySelectorAll("a, button, [role='button']");
+      targetInteraktif.forEach((el) => {
+        el.addEventListener("mouseenter", () => cursorFoto.classList.add("cursor-foto--hover"));
+        el.addEventListener("mouseleave", () => cursorFoto.classList.remove("cursor-foto--hover"));
+      });
+    }
+  </script>
   
 </body>
 </html>
