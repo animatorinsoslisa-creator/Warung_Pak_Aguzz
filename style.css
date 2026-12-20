@@ -423,7 +423,7 @@ main {
   box-shadow: 0 6px 18px rgba(212, 175, 55, 0.55);
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (hover: hover) and (pointer: none !important) {
   body,
   a,
   button,
