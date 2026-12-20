@@ -144,6 +144,23 @@
       });
     }
   </script>
+
+<img src="Foto Bulat Wajahku.png.png" alt="" class="cursor-foto" id="cursorFoto" aria-hidden="true">
+  <script>
+    const cursorFoto = document.getElementById("cursorFoto");
+    if (cursorFoto && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      window.addEventListener("mousemove", (e) => {
+        cursorFoto.style.left = `${e.clientX}px`;
+        cursorFoto.style.top = `${e.clientY}px`;
+      });
+
+      const targetInteraktif = document.querySelectorAll("a, button, [role='button']");
+      targetInteraktif.forEach((el) => {
+        el.addEventListener("mouseenter", () => cursorFoto.classList.add("cursor-foto--hover"));
+        el.addEventListener("mouseleave", () => cursorFoto.classList.remove("cursor-foto--hover"));
+      });
+    }
+  </script>
   
 </body>
 </html>
