@@ -453,3 +453,10 @@ main {
   height: 58px;
   border-color: #F3D97E;
 }
+
+.cursor-foto,
+.cursor-foto--hover {
+  pointer-events: none !important;
+  user-select: none;
+  -webkit-user-select: none;
+}
